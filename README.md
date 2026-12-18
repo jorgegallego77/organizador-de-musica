@@ -68,6 +68,10 @@ python organizador_musica.py
 | `pruebas/` | Pruebas automáticas |
 | `OrganizadorMusica.iss` | Script del instalador (Inno Setup) |
 
+## Licencia
+
+Este programa se distribuye bajo la licencia [PolyForm Noncommercial 1.0.0](LICENSE.md): puedes usarlo, copiarlo y modificarlo libremente **para fines no comerciales** (uso personal, educativo, organizaciones sin ánimo de lucro, etc.). **No está permitido el uso comercial** sin permiso del autor. Para un uso comercial, escribe al autor a través de GitHub.
+
 ## Créditos
 
 Creado por **Jorge Mario Gallego Cadavid** con asistencia de Claude (Anthropic).
