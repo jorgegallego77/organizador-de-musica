@@ -1,0 +1,280 @@
+﻿ORGANIZADOR DE MÚSICA  v5.2
+===========================
+Creado por JORGE MARIO GALLEGO CADAVID con asistencia de Claude (Anthropic).
+© 2026 Jorge Mario Gallego Cadavid. Todos los derechos reservados.
+Versión 5.2 — creada el 18/12/2026.
+Mejoras respecto de la versión 5.1:
+  • Nuevo botón «Limpiar lista» (también en Archivo > Limpiar lista,
+    Ctrl+L): vacía la lista y la pantalla para empezar con otras carpetas.
+    No borra ni cambia nada en el disco.
+  • Créditos completos con fecha y mejoras en Ayuda > Acerca de.
+Puede contener errores: verifique la información importante.
+
+Revisa las carpetas donde está tu música y, automáticamente:
+
+  - Corrige y completa las etiquetas (ID3 en MP3, Vorbis en FLAC/OGG/OPUS,
+    MP4 en M4A): título, artista, álbum, artista del álbum, año, pista,
+    disco, género, compositor, comentario, identificadores de MusicBrainz
+    y cualquier otro campo (etiquetas extendidas).
+  - Busca los datos que falten en MusicBrainz y en gnudb.org (CDDB/freedb).
+  - Incrusta la carátula en cada archivo (imagen de la carpeta, carátula ya
+    incrustada en otra canción, o Cover Art Archive), o la que elijas tú.
+  - Renombra archivos y carpetas con plantillas que puedes cambiar.
+
+Nombres por defecto:
+  - Archivos de un álbum normal:   Artista - 01 - Título.mp3
+  - Archivos de Varios Artistas:   01 - Artista - Título.mp3
+  - Carpetas:                      Artista - (Año) - Álbum
+  - Carpeta de un CD de varios:    Artista - (Año) - Álbum (CD 1)
+  - Varios CD en una carpeta:      Artista - 1-01 - Título.mp3
+  - Álbum de Varios Artistas:      Varios Artistas - (Año) - Álbum
+
+Formatos: MP3, FLAC, M4A, OGG y OPUS.
+
+
+CÓMO SE USA
+-----------
+1. Elige la carpeta con "Examinar..." o ARRÁSTRALA a la ventana (o sobre
+   el icono del programa). Puedes poner varias carpetas ("Agregar otra...").
+   También: clic derecho sobre una carpeta, una unidad o unas canciones en
+   el Explorador > "Organizar con Organizador de Música" (ver abajo).
+2. Pulsa "1. Analizar (vista previa)". No se cambia nada todavía.
+3. Revisa en una de las dos vistas:
+     - "Por carpetas": cada álbum con sus canciones.
+     - "Lista de archivos": todas las canciones en columnas, como Mp3tag.
+   Las filas en azul son las que editaste a mano.
+4. Corrige lo que quieras (ver abajo) y pulsa "2. Aplicar cambios".
+5. "Deshacer última aplicación" devuelve nombres de archivos y carpetas,
+   etiquetas y borra las imágenes/listas creadas. "Quitar todas las
+   etiquetas" y "Quitar la carátula" también se deshacen (se guarda antes
+   una copia del archivo). Las carátulas que se incrustan no se quitan.
+   Los respaldos y registros de más de 90 días se borran solos.
+6. Para trabajar con otras carpetas pulsa "Limpiar lista" (o Ctrl+L):
+   se vacían la lista y la pantalla. NO se borra ni se cambia nada en el
+   disco. Si había cambios analizados sin aplicar, pregunta antes.
+
+
+MENÚ CONTEXTUAL DEL EXPLORADOR (NUEVO EN v5.0)
+----------------------------------------------
+  - Clic derecho sobre una CARPETA, una UNIDAD, el fondo de una carpeta o
+    una o varias CANCIONES > "Organizar con Organizador de Música".
+    El programa se abre y analiza lo elegido de inmediato.
+  - Si eliges varias canciones, todas llegan a la misma ventana. Si el
+    programa ya está abierto, lo nuevo se analiza en esa ventana.
+  - Al elegir solo algunas canciones de una carpeta, la carpeta no se
+    renombra (solo los archivos).
+  - En Windows 11 la opción está en "Mostrar más opciones" (o Mayús + clic
+    derecho).
+  - Instalado: el instalador lo agrega (casilla marcada) y lo quita al
+    desinstalar. Portable: actívalo o quítalo en Opciones > "Clic derecho
+    del Explorador". Si borras el .exe portable sin quitarlo antes, usa
+    QUITAR_MENU_CONTEXTUAL.bat.
+
+
+INTERFAZ (NUEVO EN v5.0)
+------------------------
+  - Aspecto moderno al estilo Windows 11, con tema claro u oscuro
+    (botón de la luna/sol o menú Ver).
+  - Letra nítida en pantallas con escala (125 %, 150 %...).
+  - Botón "Detener" (o Esc): termina el álbum en curso y se detiene.
+  - Opciones rápidas y registro se pueden ocultar (menú Ver).
+  - Recuerda el tamaño y la posición de la ventana.
+  - Atajos: Ctrl+O carpeta, Ctrl+L limpiar lista, F5 analizar, Ctrl+S aplicar, Esc detener,
+    Ctrl+1/Ctrl+2 vistas, Ctrl+F buscar, Ctrl+E editor, F1 ayuda.
+  - Clic derecho en una canción: Reproducir, Abrir la carpeta en el
+    Explorador, Copiar la ruta, y todas las herramientas.
+
+
+FUNCIONES AL ESTILO MP3TAG
+--------------------------
+Lista de archivos (pestaña "Lista de archivos")
+  - Columnas: archivo, título, artista, álbum, artista del álbum, año,
+    pista, disco, género, duración, kbps, formato, carátula, nombre nuevo
+    y carpeta. Clic en un encabezado para ordenar (otra vez: al revés).
+  - Filtro: escribe texto para buscar en todas las columnas, o usa
+      artista:shakira   año:1990   genero:rock   titulo:amor
+      sin:carátula   sin:genero   cambios   -artista:juanes (excluir)
+    (puedes combinar varios, separados por espacio).
+
+Editor de etiquetas (pestaña "Etiquetas", a la derecha)
+  - Una canción, varias (Ctrl o Mayús + clic) o un álbum completo.
+    "<se mantienen>" = no se toca. Campo vacío = se borra.
+  - Muestra formato, duración, kbps, frecuencia, canales y tamaño.
+  - "Más campos..." abre las etiquetas extendidas.
+
+Menú Convertir
+  - Etiqueta → Nombre de archivo (formato propio para las seleccionadas).
+  - Nombre de archivo → Etiqueta (patrón, p. ej. %track% - %artist% - %title%;
+    %dummy% para partes que se ignoran).
+  - Etiqueta → Etiqueta (p. ej. título = %title% (%year%)).
+  - Texto → Etiquetas: pega una lista (una línea por canción) para un campo.
+
+Menú Acciones (también con clic derecho)
+  - Mayúsculas y minúsculas (5 formatos, en uno o todos los campos).
+  - Reemplazar texto, con expresiones regulares y sin distinguir mayúsculas.
+  - Numerar pistas (empezar en N, reiniciar por carpeta).
+  - Borrar campos (los comunes y cualquier otro por nombre).
+  - Etiquetas extendidas: ver, agregar, editar y borrar CUALQUIER campo.
+  - Marcar como Varios Artistas.
+  - Quitar todas las etiquetas y reescribirlas limpias.
+  - Quitar la carátula incrustada / Exportar la carátula a un archivo.
+  - Descartar cambios hechos a mano.
+
+Plantillas con funciones (Configuración > Nombres y Convertir)
+  %campo%, [opcional], 'texto literal' y funciones como Mp3tag:
+  $if(c,sí,no) $if2(a,b) $ifgreater(a,b,sí,no) $eql $neql $and $or $not
+  $left $right $mid $cutleft $cutright $upper $lower $caps $caps2 $firstup
+  $replace(x,buscar,cambiar) $regexp(x,patrón,cambio) $num(x,cifras)
+  $trim $len
+  Ejemplo: $num(%track%,2) - $caps(%artist%) - %title%
+
+Archivo
+  - Exportar lista a CSV (Excel) o HTML.
+  - Crear lista de reproducción (.m3u8) con la selección.
+
+
+FUNCIONES AL ESTILO MUSICBRAINZ PICARD
+--------------------------------------
+Menú Fuentes (o botón en la pestaña "Carátula")
+  - Elegir edición del álbum: MusicBrainz, gnudb por texto o gnudb por
+    duración de las pistas. Muestra fecha, país, formato y pistas.
+  - No usar datos de internet en este álbum.
+  - Guarda género, año original e identificadores de MusicBrainz, y marca
+    los Varios Artistas como recopilación.
+
+
+GNUDB.ORG (CDDB / freedb)
+-------------------------
+  - Configuración > Fuentes: escribe tu correo (gnudb lo exige en cada
+    consulta). También se envía a MusicBrainz como contacto, salvo que
+    desmarques esa casilla.
+  - gnudb solo acepta programas registrados: envía UNA vez un correo a
+    info@gnudb.org diciendo que usas "OrganizadorDeMusica" e indicando tu
+    correo de contacto. Mientras no lo registren, el programa lo avisa y
+    sigue usando MusicBrainz.
+  - Si MusicBrainz no encuentra el álbum (o sus títulos no coinciden), se
+    busca en gnudb automáticamente: primero por la duración exacta de las
+    pistas (como Mp3tag con freedb; funciona mejor con el CD completo y en
+    orden) y luego por artista y álbum.
+
+
+CONFIGURACIÓN
+-------------
+  - Nombres: plantillas (archivos normales, Varios Artistas, carpetas),
+    texto para "Varios Artistas", cifras de pista, numeración 1-01.
+  - Etiquetas: ID3v2.3/v2.4, borrar ID3v1, género, año original,
+    identificadores de MusicBrainz, recopilaciones.
+  - MusicBrainz: país y formato preferidos.
+  - Fuentes: correo y uso automático de gnudb.
+  - Carátulas: tamaño a descargar, tamaño máximo al incrustar, nombre de la
+    imagen en la carpeta.
+  - Otros: lista .m3u8 en cada álbum.
+
+
+NOTAS
+-----
+  - Carpetas con canciones de varios álbumes ("carpeta mixta"): solo se
+    corrigen los nombres de los archivos; la carpeta no se renombra.
+  - Si los títulos de internet no se parecen a los tuyos, se conservan los
+    tuyos y se avisa; puedes elegir la edición correcta a mano.
+  - No incluido: Discogs y Amazon (piden claves de cuenta), la huella
+    acústica AcoustID, las "acciones" guardadas en grupos y los scripts de
+    exportación personalizados de Mp3tag.
+  - Recomendación: haz una copia de seguridad antes de la primera vez.
+
+
+DOS FORMAS DE OBTENER EL PROGRAMA
+---------------------------------
+1) Instalado (recomendado): doble clic en CREAR_INSTALADOR.bat (ofrece
+   instalar Inno Setup con winget si falta) y ejecuta
+   "Instalador\Instalar Organizador de Musica v5.2.exe". Reemplaza la
+   versión anterior; se desinstala desde Configuración > Aplicaciones.
+2) Portable: doble clic en CREAR_EJECUTABLE.bat; aparece
+   "Organizador de Musica.exe" en esta carpeta.
+Ambos necesitan Python (con "Add Python to PATH") e internet solo para
+crear el programa.
+
+
+ARCHIVOS DEL PROYECTO
+---------------------
+  organizador_musica.py   ventana del programa (se ejecuta este)
+  version.py              número de versión y créditos (único lugar donde
+                          se cambia la versión: los .bat y el instalador
+                          lo toman de aquí)
+  nucleo.py               configuración, textos, plantillas y nombres
+  etiquetas.py            lectura y escritura de etiquetas y carátulas
+  internet.py             MusicBrainz, Cover Art Archive, gnudb y memoria
+  organizador.py          análisis, cambios, aplicar y deshacer
+  windows.py              menú contextual del Explorador y una sola ventana
+  pruebas\                pruebas automáticas (PROBAR.bat)
+  requirements.txt        versiones fijas de los componentes
+  Los .bat ejecutan las pruebas antes de crear el programa; si alguna
+  falla, no se crea nada y se muestra el error.
+
+
+HISTORIAL DE VERSIONES
+----------------------
+v5.2 (18/12/2026)
+  - Nuevo botón «Limpiar lista» (también en Archivo > Limpiar lista,
+    Ctrl+L): vacía la lista y la pantalla para empezar con otras carpetas.
+    No borra ni cambia nada en el disco.
+  - Créditos completos con fecha y mejoras en Ayuda > Acerca de.
+
+v5.1 (07/12/2026)
+  - Si se pierde la conexión, el análisis sigue sin internet en vez de
+    esperar en cada carpeta.
+  - Memoria de MusicBrainz por 30 días: volver a analizar es mucho más
+    rápido (Opciones > Borrar la memoria de MusicBrainz).
+  - El correo de Configuración > Fuentes se envía también a MusicBrainz
+    como contacto, como piden sus normas (casilla para desactivarlo).
+  - Nombres seguros en Windows: se acortan si la ruta pasa del límite de
+    260 caracteres y se evitan nombres reservados (CON, NUL, AUX...).
+  - Si dos canciones intercambian nombres, se renombran en dos pasos y ya
+    no aparece «(2)».
+  - Cada canción se lee una sola vez al analizar (antes, hasta tres).
+  - Código dividido en módulos, pruebas automáticas (PROBAR.bat),
+    versiones fijas de los componentes y versión en un solo lugar.
+
+v5.0 (07/12/2026)
+  - Menú contextual del Explorador: carpetas, unidades y canciones; una
+    sola ventana aunque se elijan varias canciones.
+  - Interfaz nueva: tema claro/oscuro, pantalla de bienvenida, botón
+    Detener, atajos de teclado, nitidez en pantallas con escala, resumen
+    del análisis, reproducir y abrir carpeta desde el clic derecho.
+  - Correcciones de seguridad:
+      * Si el disco encontrado en internet tiene otros títulos, no se usa
+        nada de él (antes se tomaban año, género y carátula).
+      * Una carpeta de canciones sueltas de varios artistas (p. ej.
+        "Descargas") ya no se trata como álbum de Varios Artistas.
+      * No se puede cerrar la ventana a mitad de escribir un archivo, y el
+        registro para deshacer se guarda después de cada álbum.
+      * "Quitar todas las etiquetas" y "Quitar la carátula" se pueden
+        deshacer (copia de seguridad).
+      * Cambiar el comentario de un MP3 ya no borra los datos de iTunes.
+      * Los campos extendidos libres se escriben en MP3 y M4A, y se avisa
+        si alguno no se pudo escribir.
+
+v4.0 (22/11/2026)
+  - gnudb.org (CDDB/freedb) como fuente: por duración de pistas y por texto,
+    automática y en "Elegir edición".
+  - Vista "Lista de archivos" con columnas, orden y filtro (como Mp3tag).
+  - Convertidores: Etiqueta→Nombre, Nombre→Etiqueta, Etiqueta→Etiqueta,
+    Texto→Etiquetas.
+  - Funciones en plantillas ($if, $num, $caps, $replace, $regexp...).
+  - Etiquetas extendidas, borrar campos, quitar todas las etiquetas,
+    quitar/exportar carátula, reemplazo con expresiones regulares,
+    numeración con opciones.
+  - Datos de audio: formato, duración, kbps, frecuencia, canales, tamaño.
+  - Exportar a HTML y lista de reproducción de la selección.
+
+v3.0 (20/11/2026)
+  - Varios Artistas "01 - Artista - Título"; plantillas configurables;
+    editor de etiquetas; herramientas; elegir edición de MusicBrainz;
+    géneros e identificadores; CSV y M3U; deshacer etiquetas.
+
+v2.0 (20/11/2026)
+  - Año entre paréntesis; "(CD n)"; arrastrar y soltar; vista previa y
+    cambio de carátula; verificación de títulos.
+
+v1.0 (20/11/2026)
+  - Primera versión.

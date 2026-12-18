@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller / Inno Setup
+build/
+dist/
+*.spec
+Instalador/
+*.exe
+
+# Paquetes y archivos temporales
+*.zip
+*.log
+*.tmp
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
